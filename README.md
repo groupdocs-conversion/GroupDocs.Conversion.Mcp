@@ -38,7 +38,7 @@ Pulls the latest stable release on every invocation. To pin to a specific
 version (recommended for shared configs and CI), append `@<version>`:
 
 ```bash
-dnx GroupDocs.Conversion.Mcp@26.11.0 --yes
+dnx GroupDocs.Conversion.Mcp@26.12.0 --yes
 ```
 
 ### Claude Desktop
@@ -99,7 +99,7 @@ docker run --rm -i \
 
 Images are published to both GHCR (`ghcr.io/groupdocs-conversion/conversion-net-mcp`) and
 Docker Hub (`groupdocs/conversion-net-mcp`) for `linux/amd64` + `linux/arm64`, tagged
-`latest` plus an immutable version tag matching each NuGet release (e.g. `:26.11.0`).
+`latest` plus an immutable version tag matching each NuGet release (e.g. `:26.12.0`).
 
 ### Global dotnet tool
 
@@ -109,7 +109,7 @@ groupdocs-conversion-mcp
 ```
 
 > **Version pinning:** in any snippet above, replace `"GroupDocs.Conversion.Mcp"` with
-> `"GroupDocs.Conversion.Mcp@26.11.0"` to lock to a specific release. Pinning is recommended
+> `"GroupDocs.Conversion.Mcp@26.12.0"` to lock to a specific release. Pinning is recommended
 > for shared / committed configs to avoid surprise upgrades.
 
 ## Available MCP Tools
