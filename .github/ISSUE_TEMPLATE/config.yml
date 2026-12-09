@@ -4,5 +4,8 @@ contact_links:
     url: https://github.com/groupdocs-conversion/GroupDocs.Conversion.Mcp/security/advisories/new
     about: Please report vulnerabilities privately — not as public issues. See SECURITY.md.
   - name: GroupDocs support forum
-    url: https://forum.groupdocs.com/
+    url: https://forum.groupdocs.com/c/conversion/
     about: Questions about the underlying GroupDocs.Conversion engine, licensing, or purchases.
+  - name: Documentation
+    url: https://docs.groupdocs.com/conversion/mcp/
+    about: Install guides, the tools reference, use cases and troubleshooting.

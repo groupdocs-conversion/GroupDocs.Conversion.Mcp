@@ -8,6 +8,8 @@
   "ghcrImage": "ghcr.io/groupdocs-conversion/conversion-net-mcp",
   "dockerHubImage": "groupdocs/conversion-net-mcp",
   "testsRepo": "groupdocs-conversion/GroupDocs.Conversion.Mcp.Tests",
+  "sourceUrl": "https://github.com/groupdocs-conversion/GroupDocs.Conversion.Mcp",
+  "defaultBranch": "main",
   "command": "dnx",
   "args": ["GroupDocs.Conversion.Mcp", "--yes"],
   "env": {

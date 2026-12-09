@@ -12,7 +12,7 @@
 
   <PropertyGroup Label="Package information">
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/groupdocs-conversion/GroupDocs.Conversion.Mcp</PackageProjectUrl>
+    <PackageProjectUrl>https://products.groupdocs.com/conversion/mcp/</PackageProjectUrl>
     <RepositoryUrl>https://github.com/groupdocs-conversion/GroupDocs.Conversion.Mcp</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <Authors>GroupDocs Contributors</Authors>
@@ -24,7 +24,7 @@
   </PropertyGroup>
 
   <PropertyGroup Label="Package Versions">
-    <GroupDocsConversionMcp>26.12.0</GroupDocsConversionMcp>
+    <GroupDocsConversionMcp>26.12.1</GroupDocsConversionMcp>
   </PropertyGroup>
 
   <PropertyGroup Label="External Dependency Versions">
